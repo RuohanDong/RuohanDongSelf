@@ -342,3 +342,22 @@ body[data-page=home] header{background:linear-gradient(#A99BD0a8,#C9BEE46b)!impo
 @media(max-width:720px){
   .home-shade{background:linear-gradient(0deg,#8E80B8b8 0%,#A99BD085 26%,#C9BEE433 55%,#B0A2D30d 78%,#9A8CC44d 100%)!important}
 }
+
+/* ===== Taro lilac, gently deepened (v2) — still airy, never the heavy purple ===== */
+:root{--navy:#9585BE;--deep:#8575AE;--ink:#443C63;--muted:#7E7799;--line:#DED7EC;--coral:#DE90A8;--paper:#F8F5FC}
+body{background:radial-gradient(ellipse at 90% 6%,#DCD5EDaa,transparent 45%),var(--paper)}
+header{background:linear-gradient(100deg,#A292C6,#BCAEDF)}
+header nav a,header nav a:last-child,.brand,.brand small,.menu{color:#443C63}
+.philosophy{background:linear-gradient(120deg,#9585BE,#BCAEDF)}
+.section-nav button.current{background:linear-gradient(125deg,#9585BE,#BCAEDF)}
+.status,.status.planning{background:#EAE3F5;color:#443C63}
+.tab-number{background:#EAE3F5}
+.contact-note{background:linear-gradient(160deg,#EAE3F5,#fff)}
+.related-pages .text-link{color:#9585BE}
+
+/* Home veil: a touch deeper, still translucent */
+body[data-page=home] header{background:linear-gradient(#9989C2b8,#BCAEDF80)!important}
+.home-shade{background:linear-gradient(90deg,#8E7EBBbf 0%,#A697C990 26%,#BCAEDF45 56%,#A697C92b 100%),linear-gradient(0deg,#8373AE73 0%,transparent 44%)!important}
+@media(max-width:720px){
+  .home-shade{background:linear-gradient(0deg,#8272ADcc 0%,#9E8FC493 26%,#BCAEDF40 55%,#A697C91a 78%,#8E7EBB5e 100%)!important}
+}

@@ -92,3 +92,53 @@ body.page-hidden .marquee-track,body.page-hidden .star{animation-play-state:paus
 
 /* Show the full portrait in the Campus Singer activity cover. */
 .activity-entries .entry-card[href="campus-singer.html"] .entry-cover img{object-fit:contain;object-position:center}
+
+/* Readable navigation cues, guidance buttons and photo captions. */
+.brand{font-size:12px;letter-spacing:1.9px}
+.brand small{font-size:8px;letter-spacing:1.8px}
+header nav a{font-size:13px;letter-spacing:.3px;font-weight:500}
+header nav a:last-child{padding:11px 22px;font-size:13px;font-weight:650}
+.back-bar>span{font-size:11px;letter-spacing:1.7px;color:#4e6c82}
+.back-home{font-size:14px;font-weight:650;padding:12px 20px;border:1.5px solid #9b7846;background:#f8fbfd;color:#17334d;box-shadow:0 3px 12px #17334d14}
+.back-home:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+.breadcrumbs{font-size:13px;color:#4a667a}
+.breadcrumbs a{color:var(--ink);border-bottom-color:#9fb6c5;font-weight:600}
+.eyebrow{font-size:11px;letter-spacing:2px}
+.page-heading>p{font-size:14px}
+.section-nav-label{font-size:10px;letter-spacing:1.4px;font-weight:650}
+.section-nav-label i{font-size:14px}
+.section-nav-label>span{font-size:9px;letter-spacing:1px}
+.section-nav button{font-size:14px;font-weight:600;color:#31546d;min-height:56px;padding:12px 14px;gap:11px}
+.tab-number{width:27px;height:27px;font-size:11px;font-weight:700}
+.tab-title{font-weight:650;letter-spacing:.15px}
+.tab-arrow{font-size:15px;opacity:.85}
+.entry-number{font-size:11px}
+.entry-action{font-size:13px}
+.site-map{font-size:13px;line-height:1.7}
+.site-map a{opacity:1}
+.button{font-size:13px;padding:14px 25px}
+.text-link{font-size:13px}
+.photo-gallery figcaption{font-size:14px;color:#456176;line-height:1.65;padding-top:15px}
+.caption-index{font-size:11px;font-weight:700;color:#8e6c3b}
+.lightbox-caption{font-size:13px!important}
+.footer-bottom{font-size:10px}
+@media(max-width:1100px){header nav a{font-size:13px}}
+@media(max-width:720px){
+  .brand{font-size:11px}
+  .brand small{font-size:7px}
+  header nav a{font-size:14px}
+  .back-home{font-size:13px;padding:10px 15px}
+  .breadcrumbs{font-size:12px;gap:8px}
+  .section-nav-label{font-size:9px}
+  .section-nav-label>span{font-size:8px}
+  .section-nav button{font-size:12px;min-height:44px;padding:9px 10px;gap:8px}
+  .tab-number{width:23px;height:23px;font-size:10px}
+  .tab-arrow{display:none}
+  .photo-gallery figcaption{font-size:13px}
+  .caption-index{font-size:10px}
+  .lightbox-caption{font-size:12px!important}
+  .site-map{font-size:12px}
+  .home-intro .button{font-size:12px}
+  .home-intro .text-link{font-size:12px}
+}
+@media(max-width:380px){.section-nav button{font-size:11px}.back-home{font-size:12px}}

@@ -178,3 +178,39 @@ body:not([data-page="home"]) .page-heading:after{content:'';position:absolute;ri
   .lightbox-caption{font-size:13px!important}
 }
 @media(max-width:380px){.photo-gallery figcaption{font-size:15px}.caption-index{font-size:12px}}
+
+/* Calmer ink-green palette and editorial structure. */
+:root{--navy:#1d4039;--deep:#12302b;--ink:#27453d;--muted:#61776e;--line:#d7e0d8;--gold:#d2ad72;--gold-dark:#967746;--paper:#f6f4ee;--coral:#b96f57;--sage:#8ba08d}
+body{background:radial-gradient(ellipse at 90% 6%,#dce8e0aa,transparent 45%),radial-gradient(ellipse at 5% 90%,#eee7d955,transparent 45%),var(--paper)}
+body[data-page=home]{background:var(--deep)}
+.entry-card{background:#fffefa;border-color:#d9e2da}
+.entry-card:hover{border-color:var(--coral);box-shadow:0 12px 30px #1d40391c}
+.section-nav{background:#fbfdf9cc;border-color:#d9e2da}
+.section-nav button{background:#ffffffb8;border-color:#d9e2da}
+.back-home{background:#fffefa;border-color:var(--coral)}
+.achievements .entry-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.achievements .entry-content{padding:24px}
+.achievements .entry-card h3{font-size:24px}
+.project-video{margin:32px 0 12px;max-width:640px}
+.project-video video{display:block;width:100%;height:auto;border-radius:16px 16px 16px 5px;border:1px solid var(--line);box-shadow:0 14px 36px #1d40391c;background:#0b1b18}
+.video-caption{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--muted);margin:12px 0 0;padding-left:14px;border-left:3px solid var(--coral)}
+.plan-photo-link{display:block;position:relative;border-radius:16px 16px 16px 5px;overflow:hidden;border:1px solid var(--line)}
+.plan-photo-link:after{content:'Visit BUCT ↗';position:absolute;right:14px;bottom:14px;background:#fffefae8;color:var(--navy);padding:8px 14px;border-radius:20px;font-size:12px;font-weight:700;box-shadow:0 3px 12px #1d403922}
+@media(max-width:1100px){.achievements .entry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){
+  .achievements .entry-grid{grid-template-columns:1fr}
+  .achievements .entry-content{padding:23px}
+  .plan-photo-link:after{font-size:11px;padding:7px 12px}
+}
+
+/* Final green-tone cleanup for remaining hardcoded blues. */
+.philosophy{background:linear-gradient(120deg,#1d4039,#2f6256);color:#f2f6f3}
+.philosophy h2{color:var(--gold)}
+.philosophy>p{color:#d6e5df}
+.philosophy-list p{border-top-color:#ffffff3d;color:#cfe0d9}
+.section-nav button.current{background:linear-gradient(125deg,#1d4039,#37695c);border-color:var(--coral)}
+.section-nav button:hover{color:var(--ink)}
+.back-home{color:var(--ink)}
+.home-shade{background:linear-gradient(90deg,#071d18ea 0%,#123b32b8 30%,#1d4c3f22 62%,#153a3022),linear-gradient(0deg,#071d1899,transparent 40%)}
+.contact-note{background:#e2ece4;border-color:#cfddd3}
+.photo-link{box-shadow:0 10px 30px #1d403910}

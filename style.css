@@ -214,3 +214,83 @@ body[data-page=home]{background:var(--deep)}
 .home-shade{background:linear-gradient(90deg,#071d18ea 0%,#123b32b8 30%,#1d4c3f22 62%,#153a3022),linear-gradient(0deg,#071d1899,transparent 40%)}
 .contact-note{background:#e2ece4;border-color:#cfddd3}
 .photo-link{box-shadow:0 10px 30px #1d403910}
+
+/* Lively blue-violet editorial theme */
+:root{--navy:#3b2d86;--deep:#241a60;--ink:#302b63;--muted:#6e68a0;--line:#dedaf1;--gold:#f2b84b;--gold-dark:#7b62cd;--paper:#f7f5fd;--coral:#ed6fa8;--sage:#8f8ad4}
+body{background:radial-gradient(ellipse at 90% 6%,#dcd3ffaa,transparent 45%),radial-gradient(ellipse at 5% 90%,#ffe2f199,transparent 45%),var(--paper)}
+header{background:linear-gradient(100deg,#35257a,#5040a4);border-bottom-color:#ffffff26}
+header nav a:hover{color:#ffcf78}
+header nav a.active:after{background:var(--coral)}
+header nav a:last-child{border-color:#ffffff5c}
+.brand small{color:#d8cff7}
+body[data-page=home] header{background:linear-gradient(#2b1e6bc9,#4b3aa866)}
+.home-screen{background:#2b2170}
+.home-shade{background:linear-gradient(90deg,#1b1255ea 0%,#37268eb8 30%,#5a48b522 62%,#33247a22),linear-gradient(0deg,#1b125599,transparent 40%)}
+.home-intro .button{background:linear-gradient(120deg,#f06fa9,#b15be0);border-color:#f06fa9;color:#fff}
+.home-intro .button:hover{background:linear-gradient(120deg,#ff86b9,#c46af0)}
+.home-intro .text-link{color:#fff;border-color:#ffffff8c}
+.hello,.availability{color:#e2d9ff}
+.home-intro h1 em{color:#fff2d4}
+.home-school{color:#d7cff7}
+.entry-card{background:#fff;border-color:#e2ddf4}
+.entry-card:hover{border-color:var(--coral);box-shadow:0 12px 30px #4a2f8f1f}
+.section-nav{background:#fffdffdd;border-color:#e2ddf4}
+.section-nav button{background:#ffffffc4;border-color:#e2ddf4;color:#4c4290}
+.section-nav button:hover{border-color:var(--coral);color:#3b2d86}
+.section-nav button.current{background:linear-gradient(125deg,#3b2d86,#7c5bd2);border-color:var(--coral);color:#fff}
+.section-nav button.current .tab-number{background:#ffffff30;border-color:#f0c8df;color:#fff}
+.tab-number{background:#f4edff;border-color:#e2d5ff;color:#7b62cd}
+.caption-index{color:var(--coral);border-right-color:#e2ddf4}
+.photo-gallery figcaption{color:var(--ink);border-left-color:var(--coral)}
+.section-intro{color:var(--ink);border-left-color:var(--coral)}
+.full-section h2:before{border-color:var(--coral)}
+.status{background:#eee9ff;color:#5a43a8;font-size:12px}
+.status.planning{background:#fff0da;color:#9a6a22}
+.philosophy{background:linear-gradient(120deg,#3b2d86,#6f52c9);color:#f6f2ff}
+.philosophy h2{color:#ffd98a}
+.philosophy>p{color:#e4dcfb}
+.philosophy-list p{border-top-color:#ffffff40;color:#e4dcfb}
+.back-home{background:#fff;border-color:var(--coral);color:var(--ink);border-radius:24px 24px 24px 8px}
+.back-home:hover{background:var(--coral);color:#fff;border-color:var(--coral)}
+.contact-note{background:linear-gradient(160deg,#efeaff,#fdfaff);border-color:#ddd4f6}
+.project-video video{background:#1a1242;border-color:#e2ddf4}
+.video-caption{color:var(--muted);border-left-color:var(--coral)}
+.plan-photo-link:after{color:var(--navy)}
+.photo-link{box-shadow:0 10px 30px #3b2d8615}
+.lightbox{background:#1d1646;border-color:#5f4f9e;color:#f6f2ff}
+
+/* Consistent, readable project write-ups. */
+.project-detail .full-section p,.project-detail .full-section li,.project-detail .note{font-size:17px!important;line-height:1.9;color:var(--ink)!important;max-width:880px}
+.project-detail .full-section h2{font-size:clamp(28px,3.2vw,40px)!important;line-height:1.3}
+.project-detail .full-section h3{font-size:25px!important;line-height:1.4;margin:30px 0 12px}
+.project-detail .project-number{font-size:12px;letter-spacing:1.6px}
+.related-pages{justify-content:flex-start;gap:14px;padding-top:34px;padding-bottom:50px}
+.related-pages .text-link{border:1px solid var(--line);border-radius:24px 24px 24px 8px;padding:11px 18px;background:#fff;font-weight:650;font-size:14px;color:var(--navy)}
+.related-pages .text-link:hover{border-color:var(--coral);color:#b9447d}
+.bottom-back{display:none}
+@media(max-width:720px){
+  .project-detail .full-section p,.project-detail .full-section li,.project-detail .note{font-size:16px!important}
+  .project-detail .full-section h2{font-size:27px!important}
+  .project-detail .full-section h3{font-size:22px!important}
+  .related-pages .text-link{font-size:13px;padding:10px 14px}
+}
+
+/* Contact page: a clean card layout with equal-weight contact details. */
+.contact-page .page-heading{padding-bottom:16px}
+.contact-page .page-heading p{font-size:16px;color:var(--muted);max-width:560px}
+.contact-page .contact-layout{grid-template-columns:1.15fr .85fr;gap:36px;align-items:stretch;padding-bottom:64px}
+.contact-card{background:#fff;border:1px solid var(--line);border-radius:26px 26px 26px 9px;padding:14px 34px;box-shadow:0 16px 40px #3b2d8612}
+.contact-card .contact-row{border-top:0;border-bottom:1px solid var(--line);padding:27px 0;display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px 16px}
+.contact-card .contact-row:last-child{border-bottom:0}
+.contact-card .contact-row small{grid-column:1/-1;font-size:11px;letter-spacing:2px;color:var(--coral);font-weight:700;margin:0}
+.contact-card .contact-row>a,.contact-card .contact-row p{font:normal clamp(19px,2vw,24px)/1.55 var(--serif);color:var(--ink);overflow-wrap:anywhere;margin:0}
+.contact-card .contact-row p{font-size:clamp(19px,2vw,24px);color:var(--ink)}
+.contact-card .contact-row button{border:1px solid var(--line);background:#f3efff;color:var(--navy);border-radius:20px;padding:7px 14px;font-size:12px;font-weight:650;margin:0;grid-column:2}
+.contact-note{padding:26px;border-radius:26px 26px 26px 9px;text-align:center;box-shadow:0 16px 40px #3b2d8612}
+.contact-note h2{font:normal 30px/1.2 var(--serif);margin:0 0 20px;color:var(--ink)}
+.contact-portrait{max-height:430px;border-radius:14px;margin-inline:auto}
+@media(max-width:720px){
+  .contact-page .contact-layout{grid-template-columns:1fr;gap:24px}
+  .contact-card{padding:10px 22px}
+  .contact-note{padding:22px}
+}

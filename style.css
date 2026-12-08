@@ -294,3 +294,51 @@ body[data-page=home] header{background:linear-gradient(#2b1e6bc9,#4b3aa866)}
   .contact-card{padding:10px 22px}
   .contact-note{padding:22px}
 }
+
+/* ===== Taro lilac theme (final) ===== */
+:root{--navy:#A89ACB;--deep:#9486BB;--ink:#4B436B;--muted:#8B84A6;--line:#E5E0F0;--gold:#EFC98C;--gold-dark:#B9965D;--paper:#FAF8FC;--coral:#E6A0B4}
+body{background:radial-gradient(ellipse at 90% 6%,#E5E0F0aa,transparent 45%),var(--paper)}
+header{background:linear-gradient(100deg,#B0A2D3,#C9BEE4);color:#4B436B}
+header nav a,header nav a:last-child,.brand,.brand small,.menu{color:#4B436B}
+header nav a:last-child{border-color:#4B436B55}
+header nav a.active:after{background:#E6A0B4}
+body[data-page=home] header{background:linear-gradient(100deg,#B0A2D3,#C9BEE4)}
+.home-screen{background:#B0A2D3}
+.home-shade{background:linear-gradient(90deg,#6E5F9Add 0%,#9486BBaa 30%,#B0A2D333 62%,#9486BB33),linear-gradient(0deg,#6E5F9A99,transparent 40%)}
+.home-intro .button{background:linear-gradient(120deg,#F0C0CE,#E6A0B4);border-color:#E6A0B4;color:#fff}
+.home-intro .text-link{color:#fff;border-color:#ffffff99}
+.hello,.availability{color:#f4f7fa}
+.home-intro h1 em{color:#fff6e8}
+.home-school{color:#eef4f8}
+.entry-card{background:#fff;border-color:#E5E0F0}
+.entry-card:hover{border-color:#E6A0B4}
+.section-nav{background:#ffffffdd;border-color:#E5E0F0}
+.section-nav button{background:#ffffffcc;border-color:#E5E0F0;color:#4B436B}
+.section-nav button.current{background:linear-gradient(125deg,#A89ACB,#C9BEE4);border-color:#E6A0B4;color:#fff}
+.tab-number{background:#F0EBF9;border-color:#E5E0F0;color:#B9965D}
+.section-nav button.current .tab-number{background:#ffffff40;color:#fff}
+.photo-gallery figcaption{color:#4B436B;border-left-color:#E6A0B4}
+.caption-index{color:#E6A0B4}
+.section-intro{color:#4B436B;border-left-color:#E6A0B4}
+.full-section h2:before{border-color:#E6A0B4}
+.status{background:#F0EBF9;color:#4B436B}
+.status.planning{background:#F0EBF9;color:#4B436B}
+.philosophy{background:linear-gradient(120deg,#A89ACB,#C9BEE4);color:#fff}
+.philosophy h2{color:var(--gold)}
+.philosophy>p,.philosophy-list p{color:#fff}
+.back-home{background:#fff;border-color:#E6A0B4;color:#4B436B}
+.related-pages .text-link{background:#fff;border-color:#E5E0F0;color:#A89ACB}
+.contact-note{background:linear-gradient(160deg,#F0EBF9,#fff);border-color:#E5E0F0}
+.contact-card{background:#fff;border-color:#E5E0F0}
+.contact-card .contact-row button{background:#F0EBF9;color:#4B436B}
+.project-video video{background:#9486BB}
+.video-caption{color:#8B84A6;border-left-color:#E6A0B4}
+.footer-bottom a{color:#4B436B}
+
+/* Home only: a light, translucent lilac veil so the blue backdrop and portrait show through. */
+body[data-page=home] header{background:linear-gradient(#A99BD0a8,#C9BEE46b)!important}
+.home-shade{background:linear-gradient(90deg,#9A8CC4a6 0%,#B0A2D37d 26%,#C9BEE42b 56%,#B0A2D31c 100%),linear-gradient(0deg,#8E80B859 0%,transparent 44%)!important}
+.home-intro .hello,.home-intro .availability,.home-description,.home-school{text-shadow:0 1px 12px #3a2f5e66}
+@media(max-width:720px){
+  .home-shade{background:linear-gradient(0deg,#8E80B8b8 0%,#A99BD085 26%,#C9BEE433 55%,#B0A2D30d 78%,#9A8CC44d 100%)!important}
+}

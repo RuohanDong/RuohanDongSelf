@@ -448,3 +448,8 @@ header nav a:last-child{font-size:15px!important}
 .resume-block h3{font-size:27px!important;line-height:1.4;margin:22px 0 10px}
 .resume-block p{font-size:22px!important;line-height:1.9;font-weight:400!important}
 .resume-block small{font-size:18px!important;font-weight:400!important}
+/* Learning Philosophy: readable numbered lines (2026-12-09) */
+.philosophy-list p{font-size:18px!important;line-height:1.85!important}
+@media(max-width:720px){
+  .philosophy-list p{font-size:18px!important;line-height:1.85!important}
+}

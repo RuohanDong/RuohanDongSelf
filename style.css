@@ -361,3 +361,21 @@ body[data-page=home] header{background:linear-gradient(#9989C2b8,#BCAEDF80)!impo
 @media(max-width:720px){
   .home-shade{background:linear-gradient(0deg,#8272ADcc 0%,#9E8FC493 26%,#BCAEDF40 55%,#A697C91a 78%,#8E7EBB5e 100%)!important}
 }
+
+/* ===== FINAL — Home: option A (solid nav + left-to-right veil, crisp portrait) ===== */
+body[data-page=home] header{background:linear-gradient(100deg,#A292C6,#BCAEDF)!important}
+.home-shade{background:linear-gradient(90deg,#8E7EBBd9 0%,#9E8FC4a6 24%,#BCAEDF30 50%,transparent 72%),linear-gradient(0deg,#443C6338 0%,transparent 32%)!important}
+.home-intro .hello,.home-intro .availability,.home-description,.home-school{text-shadow:0 1px 14px #3a2f5eaa!important}
+@media(max-width:720px){
+  .home-shade{background:linear-gradient(0deg,#8272ADcc 0%,#9E8FC493 26%,#BCAEDF40 55%,#B0A2D30a 78%,transparent 100%)!important}
+}
+
+/* ===== FINAL — Footer + nav hover: option C (deep lilac footer, crisp white text) ===== */
+footer{background:#6F5F9E!important;color:#ffffff!important;font-size:12px}
+.footer-name{color:#ffffff!important}
+.footer-name span{color:#ffffffcf!important}
+.footer-name .footer-motto>span{color:#ffe6c0!important;font-weight:700}
+.footer-bottom{color:#ffffff!important;font-size:11px}
+.footer-bottom a,.footer-bottom>a{color:#ffffff!important;font-weight:600}
+header nav a:hover{color:#ffffff!important;font-weight:700}
+header nav a.active:after{background:#DE90A8!important}

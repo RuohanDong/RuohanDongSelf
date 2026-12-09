@@ -379,3 +379,33 @@ footer{background:#6F5F9E!important;color:#ffffff!important;font-size:12px}
 .footer-bottom a,.footer-bottom>a{color:#ffffff!important;font-weight:600}
 header nav a:hover{color:#ffffff!important;font-weight:700}
 header nav a.active:after{background:#DE90A8!important}
+
+/* ===== FINAL — Option A (2026-12-09): translucent home nav, lilac marquee, larger supporting type ===== */
+body[data-page=home] header{background:linear-gradient(100deg,#B6A8D2c4,#D6CDE9b0)!important}
+.marquee{background:#6F5F9Ecc!important;border-top-color:#ffffff40!important}
+.marquee-track>span{color:#f2edfb!important;font-size:11px!important}
+.marquee b{font-size:16px!important}
+header nav a{font-size:15px!important;letter-spacing:.4px}
+header nav a:last-child{font-size:15px!important}
+.brand{font-size:14px!important}
+.menu{font-size:11px!important}
+.page-heading>p{font-size:16px!important}
+.eyebrow{font-size:12px!important}
+.full-section>p,.full-project>p,.full-course>p{font-size:16px!important;line-height:1.9!important}
+.timeline p{font-size:16px!important}
+.resume-block p{font-size:16px!important}
+.note{font-size:13px!important}
+.photo-gallery figcaption{font-size:13px!important}
+.caption-index{font-size:10px!important}
+.status{font-size:11px!important}
+.tab-number{font-size:11px!important}
+.button{font-size:13px!important}
+.home-intro .button{font-size:13px!important}
+.text-link{font-size:15px!important}
+.home-intro .text-link{font-size:15px!important}
+.back-home{font-size:16px!important}
+.section-nav button{font-size:15px!important}
+.related-pages .text-link{font-size:15px!important}
+.contact-row small{font-size:10px!important}
+.contact-row p,.contact-row>a{font-size:15px!important}
+.contact-row button{font-size:11px!important}

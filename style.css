@@ -409,3 +409,37 @@ header nav a:last-child{font-size:15px!important}
 .contact-row small{font-size:10px!important}
 .contact-row p,.contact-row>a{font-size:15px!important}
 .contact-row button{font-size:11px!important}
+
+/* ===== FINAL — Bigger body copy + legible gold subheads, steady marquee (2026-12-09) ===== */
+/* Restore contact values to their naturally large sizes (previous 15px override shrank them). */
+.contact-card .contact-row>a,.contact-card .contact-row p{font-size:clamp(21px,2.2vw,26px)!important;line-height:1.55!important}
+.contact-row small{font-size:13px!important}
+.contact-row button{font-size:13px!important;padding:9px 16px!important}
+/* Large blocks of body text — clearly bigger, without touching headings or top nav. */
+.full-section>p,.full-project>p,.full-course>p,.timeline p,.resume-block p{font-size:18px!important;line-height:1.95!important}
+.project-detail .full-section p,.project-detail .full-section li{font-size:18px!important;line-height:1.95!important}
+.note{font-size:16px!important;line-height:1.85!important}
+/* Gold subheads (Competition Track, Early-stage Planning…) — bigger and higher contrast. */
+.resume-block small{font-size:14px!important;color:#9a6f2e!important;font-weight:600!important;letter-spacing:.3px!important}
+.eyebrow{font-size:13px!important;color:#9a6f2e!important}
+.status{font-size:12px!important}
+.photo-gallery figcaption{font-size:14px!important}
+.caption-index{font-size:11px!important}
+/* Marquee: always scrolling, no play/pause control. */
+.marquee-track{animation-play-state:running!important}
+.marquee:hover .marquee-track{animation-play-state:running!important}
+.motion-toggle{display:none!important}
+.marquee-track>span{font-size:12px!important;letter-spacing:2.2px!important}
+.marquee b{font-size:17px!important}
+
+/* ===== FINAL — Even bigger body copy & gold subheads, no bolding (2026-12-09) ===== */
+/* Body paragraphs — larger, regular weight (not bold). */
+.full-section>p,.full-project>p,.full-course>p,.timeline p,.resume-block p{font-size:22px!important;line-height:1.95!important;font-weight:400!important}
+.project-detail .full-section p,.project-detail .full-section li{font-size:22px!important;line-height:1.95!important;font-weight:400!important}
+.note{font-size:18px!important;line-height:1.85!important;font-weight:400!important}
+/* Gold subheads — larger, regular weight (bold removed). */
+.resume-block small{font-size:18px!important;color:#9a6f2e!important;font-weight:400!important;letter-spacing:.3px!important}
+.eyebrow{font-size:15px!important;color:#9a6f2e!important;font-weight:400!important}
+.status{font-size:14px!important;font-weight:400!important}
+.photo-gallery figcaption{font-size:16px!important}
+.caption-index{font-size:12px!important}

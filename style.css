@@ -443,3 +443,8 @@ header nav a:last-child{font-size:15px!important}
 .status{font-size:14px!important;font-weight:400!important}
 .photo-gallery figcaption{font-size:16px!important}
 .caption-index{font-size:12px!important}
+/* ===== Resume type hierarchy: headings clearly larger than body (2026-12-09) ===== */
+.resume-block h2{font-size:33px!important;line-height:1.3}
+.resume-block h3{font-size:27px!important;line-height:1.4;margin:22px 0 10px}
+.resume-block p{font-size:22px!important;line-height:1.9;font-weight:400!important}
+.resume-block small{font-size:18px!important;font-weight:400!important}
